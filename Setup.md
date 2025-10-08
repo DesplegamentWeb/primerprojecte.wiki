@@ -2,13 +2,13 @@ Setup
 
 ### **Estructura del Proyecto**
 
-    Repositorio: primeprojecte
+  **  Repositorio:** primeprojecte
 
-    Rama principal: main
+  **  Rama principal:** main
 
-    Ramas de desarrollo: develop, release, hotfix, bugfix
+   ** Ramas de desarrollo:** develop, release, hotfix, bugfix
 
-    Estructura de carpetas:
+**    Estructura de carpetas:**
 
         src/ - Código fuente principal
 
@@ -20,22 +20,22 @@ Setup
 
 ### **Tecnologías Utilizadas**
 
-    Frontend: PHP, CSS, JavaScript
+    **Frontend:** PHP, CSS, JavaScript
 
-    Archivos principales: index.php
+    **Archivos principales:** index.php
 
-    Componentes: header.php, footer.php, nav.php
+   ** Componentes:** header.php, footer.php, nav.php
 
-    Procesamiento: form-handler.php
+    **Procesamiento:** form-handler.php
 
 ### **Gestión de Ramas**
 
-    main: Versión estable
+   ** main:** Versión estable
 
-    develop: Desarrollo activo
+    **develop:** Desarrollo activo
 
-    release: Preparación de releases
+    **release:** Preparación de releases
 
-    hotfix: Correcciones urgentes
+    **hotfix:** Correcciones urgentes
 
-    bugfix: Corrección de errores
+    **bugfix:** Corrección de errores
