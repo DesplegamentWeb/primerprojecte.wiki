@@ -1,1 +1,1 @@
-Welcome to the primerprojecte wiki!
+Esto es Setup
