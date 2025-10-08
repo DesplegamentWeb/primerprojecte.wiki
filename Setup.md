@@ -1,4 +1,6 @@
-Estructura del Proyecto
+### **Setup**
+
+### **Estructura del Proyecto**
 
     Repositorio: primeprojecte
 
@@ -16,7 +18,7 @@ Estructura del Proyecto
 
         js/ - JavaScript (main.js)
 
-Tecnologías Utilizadas
+### **Tecnologías Utilizadas**
 
     Frontend: PHP, CSS, JavaScript
 
@@ -26,7 +28,7 @@ Tecnologías Utilizadas
 
     Procesamiento: form-handler.php
 
-Gestión de Ramas
+### **Gestión de Ramas**
 
     main: Versión estable
 
