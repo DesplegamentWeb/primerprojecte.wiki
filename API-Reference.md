@@ -10,10 +10,10 @@
 
 ### **Componentes Principales**
 
-    header.php: Cabecera de la aplicación
+    `header.php`: Cabecera de la aplicación
 
-    footer.php: Pie de página
+    `footer.php`: Pie de página
 
-    nav.php: Navegación
+    `nav.php`: Navegación
 
-    form-handler.php: Procesamiento de formularios
+    `form-handler.php`: Procesamiento de formularios
