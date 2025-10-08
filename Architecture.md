@@ -11,14 +11,14 @@
 ### **Organización de Archivos**
 
 src/
-├── css/styles.css      # Estilos globales
-├── includes/           # Componentes PHP
+├── css/styles.css      
+├── includes/           
 │   ├── header.php
 │   ├── footer.php
 │   ├── nav.php
 │   └── form-handler.php
-├── js/main.js          # JavaScript cliente
-└── index.php           # Punto de entrada
+├── js/main.js         
+└── index.php           
 
 ### **Flujo de Datos**
 
